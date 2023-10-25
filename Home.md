@@ -2,7 +2,7 @@ Welcome to the Engineering exploration (CEER_A7)
 
 # Team Number : A7 
 ## Mentor Name : Prof. Abinay Gupta 
-### Need Statement : 
+### Need Statement : Automatic Solar Panel Cleaning Machine 
 ### Team Details : Team A7 comprising of Chemical, Civil, Mechanical Branch students
  
 
