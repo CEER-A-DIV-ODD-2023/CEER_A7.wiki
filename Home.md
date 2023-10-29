@@ -1,4 +1,4 @@
-Welcome to the Engineering exploration (CEER_A7)
+#1.Know your Team
 
 # Team Number : A7 
 ## Mentor Name : Prof. Abinay Gupta 
