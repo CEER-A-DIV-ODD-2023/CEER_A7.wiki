@@ -1,4 +1,4 @@
-#1.Know your Team
+# 1.Know your Team
 
 # Team Number : A7 
 ## Mentor Name : Prof. Abinay Gupta 
