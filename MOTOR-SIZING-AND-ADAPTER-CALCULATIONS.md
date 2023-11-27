@@ -1,15 +1,17 @@
 ### Volume calculation
 
 Length (l)=34cm,<br>
-Breadth (b)=7cm,
-Height (h)=2.5cm
-volume (v)=lxbxh=34x7x2.5
-      \n=595cm^3
+Breadth (b)=7cm,<br>
+Height (h)=2.5cm<br>
+volume (v)=lxbxh=34x7x2.5<br>
+      =595cm^3
+volume (v)=lxbxh=34x7x2.5<br>
+      =595cm^3
 
 ### Mass calculation
 
-volume (v)=5.95 Density(p)=0.0064
-mass=v x p=5.95x0.0064
+volume (v)=5.95 <br> Density(p)=0.0064<br>
+mass=v x p=5.95x0.0064<br>
     =0.0038kg
 
 ### Force Calculation
