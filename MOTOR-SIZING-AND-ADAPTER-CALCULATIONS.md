@@ -31,7 +31,6 @@ Force (F)=Fa+mxg(sinΘ + μcosΘ)<br>
 
  F=0.3296 <br>
 distance (d)=121.72cm<br>
-
  Torque (T)=Fxd<br>
   =0.03296x121.72<br>
   =4.011 Nm<br>
