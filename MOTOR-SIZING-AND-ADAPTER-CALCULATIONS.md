@@ -27,8 +27,7 @@ Force (F)=Fa+mxg(sinΘ + μcosΘ)<br>
  =0+0.0038x9.8(sin(45)+0.3(cos(45)))<br>
 
  =0.3296 N
-
-Torque calculation<br>
+### Torque calculation<br>
 
 
  F=0.3296 <br>
