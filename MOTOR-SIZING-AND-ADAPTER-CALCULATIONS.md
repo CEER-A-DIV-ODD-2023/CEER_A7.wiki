@@ -16,7 +16,7 @@ mass=v x p=5.95x0.0064<br>
 
 ### Force Calculation
 
- Applied force (Fa)=0 mass=0.0038kg  g=9.8m/s^2  Θ=45 μ=0.3
+ Applied force (Fa)=0 mass=0.0038kg  gravity (g)=9.8m/s^2  Θ=45 μ=0.3
 F=Fa+mxg(sinΘ + μcosΘ)
  =0+0.0038x9.8(sin(45)+0.3(cos(45)))
  =0.3296 N
