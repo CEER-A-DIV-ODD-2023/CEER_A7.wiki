@@ -23,11 +23,8 @@ mass=v x p<br>
  gravity (g)=9.8m/s^2  <br>
 Θ=45 <br>
 μ=0.3<br>
-
 Force (F)=Fa+mxg(sinΘ + μcosΘ)<br>
-
  =0+0.0038x9.8(sin(45)+0.3(cos(45)))<br>
-
  =0.3296 N
 ### Torque calculation<br>
 
