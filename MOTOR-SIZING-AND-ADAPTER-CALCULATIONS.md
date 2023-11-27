@@ -1,6 +1,6 @@
 ### Volume calculation
 
-Length (l)=34cm,
+Length (l)=34cm,<br>
 Breadth (b)=7cm,
 Height (h)=2.5cm
 volume (v)=lxbxh=34x7x2.5
@@ -26,7 +26,7 @@ Torque calculation
   =0.03296x121.72
   =4.011 Nm
 
-##According to Torque the RPM of the motor is determined. 
+## According to Torque the RPM of the motor is determined. 
 In this case 45 rpm motor is required.
 
 ## Motor Power calculation
