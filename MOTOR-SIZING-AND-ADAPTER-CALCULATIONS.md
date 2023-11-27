@@ -12,7 +12,8 @@ volume (v)=lxbxh<br>
 
 
 volume (v)=5.95 <br> Density(p)=0.0064<br>
-mass=v x p=5.95x0.0064<br>
+mass=v x p<br>
+=5.95x0.0064<br>
     =0.0038kg
 
 ### Force Calculation
