@@ -46,7 +46,5 @@ In this case 45 rpm motor is required.<br>
 ## Motor Power calculation
 
  Motor power=(2xπxNxT)/60<br>
-
-     =(2x3.142x45x4.011)/60<br>
-
-     =18.9 watts
+ =(2x3.142x45x4.011)/60<br>
+ =18.9 watts
