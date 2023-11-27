@@ -3,10 +3,10 @@
 Length (l)=34cm,<br>
 Breadth (b)=7cm,<br>
 Height (h)=2.5cm<br>
-volume (v)=lxbxh=34x7x2.5<br>
+volume (v)=lxbxh<br>
+=34x7x2.5<br>
       =595cm^3
-volume (v)=lxbxh=34x7x2.5<br>
-      =595cm^3
+      
 
 ### Mass calculation<br>
 
