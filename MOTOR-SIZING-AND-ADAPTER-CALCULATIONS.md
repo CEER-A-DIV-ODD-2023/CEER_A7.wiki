@@ -1,20 +1,20 @@
 ### Volume calculation
 
-Length l=34cm,
+Length (l)=34cm,
 Breadth (b)=7cm,
 Height (h)=2.5cm
-volume=lxbxh=34x7x2.5
+volume (v)=lxbxh=34x7x2.5
       \n=595cm^3
 
 ### Mass calculation
 
-v=5.95 m^3 p=0.0064
+volume (v)=5.95 Density(p)=0.0064
 mass=v x p=5.95x0.0064
     =0.0038kg
 
 ### Force Calculation
 
- Fa=0 m=0.0038kg  g=9.8m/s^2  Θ=45 μ=0.3
+ Applied force (Fa)=0 mass=0.0038kg  g=9.8m/s^2  Θ=45 μ=0.3
 F=Fa+mxg(sinΘ + μcosΘ)
  =0+0.0038x9.8(sin(45)+0.3(cos(45)))
  =0.3296 N
