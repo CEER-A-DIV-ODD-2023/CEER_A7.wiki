@@ -1,21 +1,21 @@
 ##Volume calculation
-### l=34cm,b=7cm,h=2.5cm
+l=34cm,b=7cm,h=2.5cm
 volume=lxbxh=34x7x2.5
       =595cm^3
 
 ##Mass calculation
-### v=5.95 m^3 p=0.0064
+ v=5.95 m^3 p=0.0064
 mass=v x p=5.95x0.0064
     =0.0038kg
 
 ##Force Calculation
-### Fa=0 m=0.0038kg  g=9.8m/s^2  Θ=45 μ=0.3
+ Fa=0 m=0.0038kg  g=9.8m/s^2  Θ=45 μ=0.3
 F=Fa+mxg(sinΘ + μcosΘ)
  =0+0.0038x9.8(sin(45)+0.3(cos(45)))
  =0.3296 N
 
 ##Torque calculation
- ### F=0.3296 d=121.72cm
+  F=0.3296 d=121.72cm
  T=Fxd
   =0.03296x121.72
   =4.011 Nm
@@ -24,6 +24,6 @@ F=Fa+mxg(sinΘ + μcosΘ)
 ##In this case 45 rpm motor is required.
 
 ## Motor Power calculation
- ###M.P.=(2xπxNxT)/60
+ M.P.=(2xπxNxT)/60
      =(2x3.142x45x4.011)/60
      =18.9 watts
