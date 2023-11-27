@@ -4,7 +4,7 @@ volume=lxbxh=34x7x2.5
       =595cm^3
 
 ##Mass calculation
-###v=5.95 m^3 p=0.0064
+### v=5.95 m^3 p=0.0064
 mass=v x p=5.95x0.0064
     =0.0038kg
 
