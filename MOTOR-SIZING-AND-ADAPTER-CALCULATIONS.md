@@ -1,6 +1,6 @@
 ##Volume calculation
 
-l=34cm,b=7cm,h=2.5cm
+\n l=34cm,b=7cm,h=2.5cm
 volume=lxbxh=34x7x2.5
       =595cm^3
 
