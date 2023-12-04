@@ -5,4 +5,9 @@
 # Moving part
 <img src="" height="600" width="1000">
 
+# Smooth rods
+<img src="" height="600" width="1000">
 
+
+# Assembly
+<img src="" height="600" width="1000">
