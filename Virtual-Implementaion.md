@@ -9,7 +9,9 @@
 # Smooth rods
 
 <img src="" height="600" width="1000">
+![Uploading rods.jpg…]()
 
 
 # Assembly
 <img src="" height="600" width="1000">
+https://github.com/CEER-A-DIV-ODD-2023/CEER_A7/assets/146187706/bc6dfe3b-1ff7-40a3-9112-32cbecf48c19
