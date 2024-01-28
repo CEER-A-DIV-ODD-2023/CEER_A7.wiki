@@ -4,14 +4,14 @@
 ○Breadth (b)=3cm,<br>
 ○Height (h)=0.2cm<br>
 ●Volume (v)=l×b×h<br>
-           =34x3x0.2<br>
+           =26cm×3cm×0.2cm<br>
            =15.6cm³<br>
-           = 0.0000156m³
+           =0.0000156m³
 
 ### Mass calculation of magnets and screws<br>
-•Mass of magnet:- 10g= 0.01kg×6 = 0.06kg<br>
-•Mass of screws:- 10g= 0.01kg×3 = 0.03kg<br>
-●Total mass= 0.09kg.
+•Mass of magnet:- 10g = 0.01kg×6 = 0.06kg<br>
+•Mass of screws:- 10g = 0.01kg×3 = 0.03kg<br>
+●Total mass:- 0.09kg.
       
 
 ### Mass calculation <br>
