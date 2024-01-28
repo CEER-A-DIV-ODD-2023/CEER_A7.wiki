@@ -31,10 +31,10 @@
 •Applied force (Fa)=0 N<br>
 •Mass=0.1085 kg <br>
 •Gravity (g)=9.8 m/s²  <br>
-•Θ=45 <br>
+•Θ=45° <br>
 •μ=0.4<br>
 ●Force (F)=Fa+m×g(sinΘ + μcosΘ)<br>
- F =0+0.1085×9.8(sin(45)+0.4(cos(45)))<br>
+ F =0+0.1085×9.8(sin(45°)+0.4(cos(45°)))<br>
  F = 1.052 N
 
 ### Adding factor of safety<br>
