@@ -1,6 +1,6 @@
 ### Volume calculation of moving part 
 
-Length (l)=34cm,<br>
+Length (l)=26cm,<br>
 Breadth (b)=3cm,<br>
 Height (h)=0.2cm<br>
 volume (v)=lxbxh<br>
