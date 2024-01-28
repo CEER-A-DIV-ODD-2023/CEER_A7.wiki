@@ -18,7 +18,7 @@
 
 
 ○volume (v)= 0.0000156 m³ <br> ○Density(p)=1190 kg/m³<br>
-○mass= v×p<br>
+●mass= v×p<br>
      = 0.0000156x1190<br>
      = 0.0185kg<br>
      = 0.0185 + Mass of magnets and screws<br>
