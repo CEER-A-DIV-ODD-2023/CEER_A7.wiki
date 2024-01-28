@@ -28,30 +28,35 @@ mass=v x p<br>
 
 ### Force Calculation<br>
 
- Applied force (Fa)=0<br>
- mass=0.0038kg <br>
- gravity (g)=9.8m/s^2  <br>
-Θ=45 <br>
-μ=0.3<br>
-Force (F)=Fa+mxg(sinΘ + μcosΘ)<br>
- =0+0.0038x9.8(sin(45)+0.3(cos(45)))<br>
- =0.3296 N
+•Applied force (Fa)=0 N<br>
+•Mass=0.1085 kg <br>
+•Gravity (g)=9.8 m/s²  <br>
+•Θ=45 <br>
+•μ=0.4<br>
+Force (F)=Fa+m×g(sinΘ + μcosΘ)<br>
+ F =0+0.1085×9.8(sin(45)+0.4(cos(45)))<br>
+ F = 1.052 N
+
+### Adding factor of safety<br>
+ Force×FOS= 1.052×1.5 = 1.578 N 
+
 ### Torque calculation<br>
 
-
- F=0.3296 <br>
-distance (d)=121.72cm<br>
+•F=1.578<br>
+•distance (d)= 0.26×2(moving left to right)<br>
  Torque (T)=Fxd<br>
-  =0.03296x121.72<br>
-  =4.011 Nm<br>
+  =1.578×(0.26×2)<br>
+  =0.82 Nm<br>
 
 
 ## According to Torque the RPM of the motor is determined. 
-In this case 45 rpm motor is required.<br>
+In this case 500rpm motor is required.<br>
+
+●Therefore the motor to be used is 500rmp,12V low noise DC motor<br>
 
 
 ## Motor Power calculation
 
  Motor power=(2xπxNxT)/60<br>
- =(2x3.142x45x4.011)/60<br>
- =18.9 watts
+ =(2×3.142x500x0.82)/60<br>
+ = 42.9watts
