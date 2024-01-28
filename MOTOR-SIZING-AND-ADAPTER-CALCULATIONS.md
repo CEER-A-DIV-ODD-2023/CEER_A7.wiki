@@ -1,22 +1,32 @@
-### Volume calculation
+### Volume calculation of moving part 
 
 Length (l)=34cm,<br>
-Breadth (b)=7cm,<br>
-Height (h)=2.5cm<br>
+Breadth (b)=3cm,<br>
+Height (h)=0.2cm<br>
 volume (v)=lxbxh<br>
-=34x7x2.5<br>
-      =595cm^3
+=34x3x0.2<br>
+      =15.6cm³<br>
+      = 0.0000156m³
+
+### Mass calculation of magnets and screw<br>
+Mass of magnet:- 10g= 0.01kg×6 = 0.06kg<br>
+Mass of screws:- 10g= 0.01kg×3 = 0.03kg<br>
+Total mass= 0.09kg.
       
 
-### Mass calculation<br>
+### Mass calculation <br>
 
 
-volume (v)=5.95 <br> Density(p)=0.0064<br>
+volume (v)=0.0000156 m³ <br> Density(p)=1190 kg/m³<br>
 mass=v x p<br>
-=5.95x0.0064<br>
-    =0.0038kg
+=0.0000156x1190<br>
+    =0.0185kg<br>
+   = 0.0185 + Mass of magnets and screws<br>
+   = 0.0185 + 0.09<br>
+  = 0.1085 kg
 
-### Force Calculation
+
+### Force Calculation<br>
 
  Applied force (Fa)=0<br>
  mass=0.0038kg <br>
