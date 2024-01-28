@@ -44,7 +44,7 @@
 
 •F=1.578<br>
 •distance (d)= 0.26×2(moving left to right)<br>
- Torque (T)=Fxd<br>
+●Torque (T)=Fxd<br>
   =1.578×(0.26×2)<br>
   =0.82 Nm<br>
 
