@@ -51,7 +51,7 @@ F= μ * mg
 ## According to Torque the RPM of the motor is determined. 
 In this case 1000rpm motor is required.<br>
 
-●Therefore the motor to be used is 500rmp,5V-12V, 1-5A,DC motor geared motor<br>
+●Therefore the motor to be used is 1000rmp,5V-12V, 1-5A,DC motor geared motor<br>
 
 
 ## Motor Power calculation
