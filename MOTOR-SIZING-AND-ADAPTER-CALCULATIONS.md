@@ -57,5 +57,5 @@ In this case 1000rpm motor is required.<br>
 ## Motor Power calculation
 
  Motor power=(2×π×N×T)/60<br>
- =(2×3.142×1000×0.82)/60<br>
+ =(2×3.142×1000×0.331)/60<br>
  = 34.66watts
